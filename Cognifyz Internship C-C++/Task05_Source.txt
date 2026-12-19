@@ -1,0 +1,3 @@
+Welcome to Cognifyz Technologies.
+I am learning C and C++ programming.
+This is my Internship Task 5.
